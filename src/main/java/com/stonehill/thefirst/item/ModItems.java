@@ -19,14 +19,14 @@ public class ModItems {
 
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TheFirst.MODID);
 
-    //armor
+    //dismuth armor set
     public static final DeferredItem<ArmorItem> DISMAL_HELMET = ITEMS.register("dismal_helmet",
             () -> new ModArmorItem(
                     ModArmorMaterials.DISMAL_ARMOR_MATERIAL,
                     ArmorItem.Type.HELMET,
                     new Item.Properties()
                             .rarity(Rarity.UNCOMMON)
-                            .durability(ArmorItem.Type.HELMET.getDurability(32))
+                            .durability(ArmorItem.Type.HELMET.getDurability(48))
             ));
     public static final DeferredItem<ArmorItem> DISMAL_CHESTPLATE = ITEMS.register("dismal_chestplate",
             () -> new ArmorItem(
@@ -34,7 +34,7 @@ public class ModItems {
                     ArmorItem.Type.CHESTPLATE,
                     new Item.Properties()
                             .rarity(Rarity.UNCOMMON)
-                            .durability(ArmorItem.Type.CHESTPLATE.getDurability(32))
+                            .durability(ArmorItem.Type.CHESTPLATE.getDurability(48))
             ));
     public static final DeferredItem<ArmorItem> DISMAL_LEGGINGS = ITEMS.register("dismal_leggings",
             () -> new ArmorItem(
@@ -42,7 +42,7 @@ public class ModItems {
                     ArmorItem.Type.LEGGINGS,
                     new Item.Properties()
                             .rarity(Rarity.UNCOMMON)
-                            .durability(ArmorItem.Type.LEGGINGS.getDurability(32))
+                            .durability(ArmorItem.Type.LEGGINGS.getDurability(48))
             ));
     public static final DeferredItem<ArmorItem> DISMAL_BOOTS = ITEMS.register("dismal_boots",
             () -> new ArmorItem(
@@ -50,7 +50,7 @@ public class ModItems {
                     ArmorItem.Type.BOOTS,
                     new Item.Properties()
                             .rarity(Rarity.UNCOMMON)
-                            .durability(ArmorItem.Type.BOOTS.getDurability(32))
+                            .durability(ArmorItem.Type.BOOTS.getDurability(48))
             ));
 
     //incontinuitous tool set

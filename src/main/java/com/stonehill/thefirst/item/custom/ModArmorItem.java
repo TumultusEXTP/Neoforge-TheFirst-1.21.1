@@ -26,6 +26,7 @@ public class ModArmorItem extends ArmorItem {
                             List.of(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 1, 1, false, false),
                                     new MobEffectInstance(MobEffects.SATURATION, 1, 1, false, false),
                                     new MobEffectInstance(MobEffects.DARKNESS, 32, 0, false, false),
+                                    new MobEffectInstance(MobEffects.NIGHT_VISION, 1, 4, false, false),
                                     new MobEffectInstance(MobEffects.SLOW_FALLING, 1, 1, false, false)))
                     .build();
 
