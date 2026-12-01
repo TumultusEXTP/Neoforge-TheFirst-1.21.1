@@ -2,18 +2,29 @@
 
 ## CURRENT VERSION:
 
+### v0.0.0.43-beta
+##### Notes:
+- Added custom potion from 27th video
+##### Additions:
+- Potions for the Slimey effect
+##### Changes:
+- Dismal Armor Darkness effect is now visible
+
+---
+## OLD VERSIONS:
+
 ### v0.0.0.42-beta
 ##### Notes:
 - Added effect from 26th video
 ##### Additions:
 - Slimey effect
-  - Allows for wall climbing
-  - 25% less speed
+    - Allows for wall climbing
+    - 25% less speed
 ##### Changes:
 - Dismal armor set now gives darkness
 
----
-## OLD VERSIONS:
+<br>
+<br>
 
 ### v0.0.0.41-beta
 ##### Notes:
