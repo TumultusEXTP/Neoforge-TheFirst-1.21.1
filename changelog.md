@@ -2,6 +2,21 @@
 
 ## CURRENT VERSION:
 
+### v0.0.0.44-beta
+##### Notes:
+- Added paintings from 28th video
+##### Additions:
+- Paintings by NanoAttack
+  - Saw Them
+  - Shrimp
+  - World
+##### Changes:
+- Dismal Armor set now gives night vision
+- Buffed Dismal Armor set durability
+
+---
+## OLD VERSIONS:
+
 ### v0.0.0.43-beta
 ##### Notes:
 - Added custom potion from 27th video
@@ -10,8 +25,8 @@
 ##### Changes:
 - Dismal Armor Darkness effect is now visible
 
----
-## OLD VERSIONS:
+<br>
+<br>
 
 ### v0.0.0.42-beta
 ##### Notes:
