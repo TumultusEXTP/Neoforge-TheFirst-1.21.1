@@ -5,6 +5,7 @@ import com.stonehill.thefirst.component.ModDataComponents;
 import com.stonehill.thefirst.effect.ModEffects;
 import com.stonehill.thefirst.item.ModCreativeModeTabs;
 import com.stonehill.thefirst.item.ModItems;
+import com.stonehill.thefirst.potion.ModPotions;
 import com.stonehill.thefirst.sound.ModSounds;
 import com.stonehill.thefirst.util.ModItemProperties;
 import net.neoforged.api.distmarker.Dist;
@@ -47,6 +48,7 @@ public class TheFirst {
         ModDataComponents.register(modEventBus);
         ModSounds.register(modEventBus);
         ModEffects.register(modEventBus);
+        ModPotions.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
