@@ -2,20 +2,33 @@
 
 ## CURRENT VERSION:
 
+### v0.0.0.45-beta
+##### Notes:
+- Added custom enchantments from 30th video
+##### Additions:
+- Lightning Striker enchantment
+  - Weapon enchantment which summons lightning bolts upon use
+##### Changes:
+- Dismal Armor set is added to armor enchantable tags
+- Incontinuitous Bloom can now be enchanted with Unbreaking and Mending
+
+---
+## OLD VERSIONS:
+
 ### v0.0.0.44-beta
 ##### Notes:
 - Added paintings from 28th video
 ##### Additions:
 - Paintings by NanoAttack
-  - Saw Them
-  - Shrimp
-  - World
+    - Saw Them
+    - Shrimp
+    - World
 ##### Changes:
 - Dismal Armor set now gives night vision
 - Buffed Dismal Armor set durability
 
----
-## OLD VERSIONS:
+<br>
+<br>
 
 ### v0.0.0.43-beta
 ##### Notes:
