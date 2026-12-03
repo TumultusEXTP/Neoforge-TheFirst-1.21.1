@@ -3,6 +3,7 @@ package com.stonehill.thefirst;
 import com.stonehill.thefirst.block.ModBlocks;
 import com.stonehill.thefirst.component.ModDataComponents;
 import com.stonehill.thefirst.effect.ModEffects;
+import com.stonehill.thefirst.enchantment.ModEnchantmentEffects;
 import com.stonehill.thefirst.item.ModCreativeModeTabs;
 import com.stonehill.thefirst.item.ModItems;
 import com.stonehill.thefirst.potion.ModPotions;
@@ -49,6 +50,7 @@ public class TheFirst {
         ModSounds.register(modEventBus);
         ModEffects.register(modEventBus);
         ModPotions.register(modEventBus);
+        ModEnchantmentEffects.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

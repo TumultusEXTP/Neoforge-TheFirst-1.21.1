@@ -58,6 +58,21 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(ModItems.DISMAL_LEGGINGS.get())
                 .add(ModItems.DISMAL_BOOTS.get());
 
+        tag(ItemTags.ARMOR_ENCHANTABLE)
+                .add(ModItems.DISMAL_HELMET.get())
+                .add(ModItems.DISMAL_CHESTPLATE.get())
+                .add(ModItems.DISMAL_LEGGINGS.get())
+                .add(ModItems.DISMAL_BOOTS.get());
+
+        tag(ItemTags.HEAD_ARMOR)
+                .add(ModItems.DISMAL_HELMET.get());
+        tag(ItemTags.CHEST_ARMOR)
+                .add(ModItems.DISMAL_CHESTPLATE.get());
+        tag(ItemTags.LEG_ARMOR)
+                .add(ModItems.DISMAL_LEGGINGS.get());
+        tag(ItemTags.FOOT_ARMOR)
+                .add(ModItems.DISMAL_BOOTS.get());
+
         tag(ItemTags.SWORDS)
                 .add(ModItems.INCONTINUITOUS_SWORD.get());
         tag(ItemTags.AXES)
@@ -68,6 +83,9 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(ModItems.INCONTINUITOUS_SHOVEL.get());
         tag(ItemTags.HOES)
                 .add(ModItems.INCONTINUITOUS_HOE.get());
+
+        tag(ItemTags.DURABILITY_ENCHANTABLE)
+                .add(ModItems.INCONTINUITOUS_BLOOM.get());
 
         this.tag(ItemTags.TRIM_MATERIALS)
                 .add(ModItems.NIHILITY.get());
