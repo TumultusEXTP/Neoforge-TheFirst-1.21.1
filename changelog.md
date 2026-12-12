@@ -2,18 +2,32 @@
 
 ## CURRENT VERSION:
 
+### v0.0.0.46-beta
+##### Notes:
+- Added custom crop from 31st video
+- Added custom bush from 32nd video
+##### Additions:
+- Radish crop
+- Radish Seeds
+- Goji Berries and berry bush
+##### Changes:
+- Radish can now be grown
+
+---
+## OLD VERSIONS:
+
 ### v0.0.0.45-beta
 ##### Notes:
 - Added custom enchantments from 30th video
 ##### Additions:
 - Lightning Striker enchantment
-  - Weapon enchantment which summons lightning bolts upon use
+    - Weapon enchantment which summons lightning bolts upon use
 ##### Changes:
 - Dismal Armor set is added to armor enchantable tags
 - Incontinuitous Bloom can now be enchanted with Unbreaking and Mending
 
----
-## OLD VERSIONS:
+<br>
+<br>
 
 ### v0.0.0.44-beta
 ##### Notes:
