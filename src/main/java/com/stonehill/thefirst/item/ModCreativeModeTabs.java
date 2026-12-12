@@ -6,7 +6,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -60,6 +59,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RAW_BISMUTH);
                         output.accept(ModItems.CHISEL);
                         output.accept(ModItems.RADISH);
+                        output.accept(ModItems.RADISH_SEEDS);
+                        output.accept(ModItems.GOJI_BERRIES);
                         output.accept(ModItems.FROSTFIRE_ICE);
                         output.accept(ModItems.STARLIGHT_ASHES);
 

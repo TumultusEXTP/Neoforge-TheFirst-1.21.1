@@ -22,6 +22,8 @@
   "block.oiprotoikosmoi.bismuth_door": "Bismuth Door",
   "block.oiprotoikosmoi.bismuth_trapdoor": "Bismuth Trapdoor",
   "block.oiprotoikosmoi.bismuth_lamp": "Bismuth Lamp",
+  "block.oiprotoikosmoi.radish_crop": "Radish Crop",
+  "block.oiprotoikosmoi.goji_berry_bush": "Goji Berry Bush",
 
   "item.oiprotoikosmoi.dismal_helmet": "Dismal Helmet",
   "item.oiprotoikosmoi.dismal_chestplate": "Dismal Chestplate",
@@ -63,6 +65,8 @@
   "item.minecraft.potion.effect.slimey_potion": "Slimey Potion",
   "item.minecraft.splash_potion.effect.slimey_potion": "Splash Slimey Potion",
   "item.minecraft.lingering_potion.effect.slimey_potion": "Lingering Slimey Potion",
+  "item.oiprotoikosmoi.radish_seeds": "Radish Seeds",
+  "item.oiprotoikosmoi.goji_berries": "Goji Berries",
 
   "trim_material.oiprotoikosmoi.nihility": "Nihil Material",
 

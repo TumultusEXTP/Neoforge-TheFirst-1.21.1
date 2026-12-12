@@ -1,10 +1,7 @@
 package com.stonehill.thefirst.block;
 
 import com.stonehill.thefirst.TheFirst;
-import com.stonehill.thefirst.block.custom.BismuthLampBlock;
-import com.stonehill.thefirst.block.custom.MagicBlock;
-import com.stonehill.thefirst.block.custom.NihilBlock;
-import com.stonehill.thefirst.block.custom.UnstableIncontinuityBlock;
+import com.stonehill.thefirst.block.custom.*;
 import com.stonehill.thefirst.item.ModItems;
 import com.stonehill.thefirst.sound.ModSounds;
 import net.minecraft.network.chat.Component;
@@ -117,6 +114,11 @@ public class ModBlocks {
     //magic block
     public static final DeferredBlock<Block> MAGIC_BLOCK = registerBlock("magic_block",
             () -> new MagicBlock(BlockBehaviour.Properties.of().strength(2f).noLootTable().sound(ModSounds.MAGIC_BLOCK_SOUNDS)));
+
+    public static final DeferredBlock<Block> RADISH_CROP = BLOCKS.register("radish_crop",
+            () -> new RadishCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT)));
+    public static final DeferredBlock<Block> GOJI_BERRY_BUSH = BLOCKS.register("goji_berry_bush",
+            () -> new GojiBerryBushBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.SWEET_BERRY_BUSH)));
 
 
 
