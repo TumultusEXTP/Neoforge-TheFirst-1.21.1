@@ -2,6 +2,15 @@
 
 ## CURRENT VERSION:
 
+### v0.0.0.47-beta
+##### Notes:
+- World Gen stuff from 33rd video
+##### Additions:
+- Capabilities for custom world gen
+
+---
+## OLD VERSIONS:
+
 ### v0.0.0.46-beta
 ##### Notes:
 - Added custom crop from 31st video
@@ -13,8 +22,8 @@
 ##### Changes:
 - Radish can now be grown
 
----
-## OLD VERSIONS:
+<br>
+<br>
 
 ### v0.0.0.45-beta
 ##### Notes:
